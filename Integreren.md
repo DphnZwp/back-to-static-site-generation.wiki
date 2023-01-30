@@ -1,2 +1,2 @@
 ## Vercel
-Ik heb alleen de build map live gezet.
+Ik heb alleen de build map live gezet met Vercel.
